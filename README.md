@@ -16,6 +16,7 @@ Este projeto consiste em um Agente Inteligente de Atendimento ao Cliente integra
 
 ## 🏗️ Arquitetura do Projeto
 
+```text
 runflow-agent/
 ├── src/
 │   ├── agent/
@@ -30,7 +31,7 @@ runflow-agent/
 ├── .env.example          # Modelo de variáveis de ambiente
 ├── package.json          # Dependências e scripts do projeto
 └── tsconfig.json         # Configurações do compilador TypeScript
-
+```
 ---
 
 ## 🚀 Como Executar o Projeto
